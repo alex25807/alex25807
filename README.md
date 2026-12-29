@@ -41,7 +41,7 @@
 | Курс / Программа | Организация | Статус | Дипломный проект |
 |------------------|-------------|--------|------------------|
 | **Нейросети: от принципов к практике** (50 ак. ч.) | Университет «Зерокодер» | ✅ Завершён ([сертификат](certificates/zerocoder-neuroseti-20389.png)) | 📖 [«Открытия, изменившие всё»](https://github.com/alex25807/ai-book-discoveries) (авторская книга) |
-| **Промт-инжиниринг** (186 ак. ч.) | Университет «Зерокодер» | ✅ Завершён ([RU](certificates/zerocoder-prompt-engineering-ru-42072.png) / [EN](certificates/zerocoder-prompt-engineering-en-42075.png)) | 📖 «ИИ‐ассистент для аренды домов» |
+| **Промт-инжиниринг** (186 ак. ч.) | Университет «Зерокодер» | ✅ Завершён ([RU](certificates/zerocoder-prompt-engineering-ru-42072.png) / [EN](certificates/zerocoder-prompt-engineering-en-42075.png)) | 📖 [«ИИ‐ассистент для аренды домов»](https://github.com/alex25807/house-rent-bot) |
 | **Вайбкодинг на Cursor** (2 мес.) | Университет «Зерокодер» | 🔄 Завершаю обучение | — |
 | **Интенсив по промпт-инжинирингу** | Университет «Зерокодер» | ✅ Завершён ([сертификат](certificates/zerocoder-intensive-prompt-18114.png)) | AI-ассистент, интегрированный в Telegram |
 | **Интенсив по разработке чат-ботов** | Университет «Зерокодер» | ✅ Завершён ([сертификат](certificates/zerocoder-intensive-chatbots-32862.png)) | Бот-нутрициолог с AI-ассистентом на Salebot |
@@ -61,6 +61,6 @@
 <details>
 <summary>📈 GitHub Activity</summary>
 <br>
-<img src="https://github-readme-stats.vercel.app/api?username=alex25807&show_icons=true&theme=radical&hide=stars" alt="GitHub Stats">
+<img src="https://github-stats-extended.vercel.app/api?username=alex25807&show_icons=true&theme=radical&hide=stars" alt="GitHub Stats">
 </details>
 
